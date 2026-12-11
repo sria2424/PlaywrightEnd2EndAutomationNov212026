@@ -1,5 +1,5 @@
 import {Locator,Page} from "@playwright/test";
-import {BasePage} from "./basepage";
+import {BasePage} from "./basePage";
 import { getCredentials } from "../utils/auth"; // to import the usertype value
 
 export class LoginPage extends BasePage {
